@@ -1,161 +1,231 @@
-// import React, { useState, useEffect } from 'react';
-import { Terminal, Lock } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { useState } from 'react';
+import { Terminal, Lock, Shield, Flag } from 'lucide-react';
+import EventCard from '@/components/EventCard';
+import type { Event } from '@/components/EventCard';
 
+const EventsPage = () => {
+  const [activeCard, setActiveCard] = useState<string | null>(null);
 
-// interface GlitchTextProps {
-//   text: string;
-//   className?: string;
-// }
-
-// const GlitchText: React.FC<GlitchTextProps> = ({ text, className = "" }) => {
-//   const [displayText, setDisplayText] = useState<string>(text);
-  
-//   useEffect(() => {
-//     const glitchInterval = setInterval(() => {
-//       const chars = '!<>-_\\/[]{}—=+*^?#________';
-//       let iterations = 0;
-      
-//       const glitchTimer = setInterval(() => {
-//         setDisplayText(
-//           text.split('').map((_char, index) => {
-//             if (index < iterations) return text[index];
-//             return chars[Math.floor(Math.random() * chars.length)];
-//           }).join('')
-//         );
-        
-//         iterations += 1/2;
-        
-//         if (iterations >= text.length) {
-//           clearInterval(glitchTimer);
-//           setDisplayText(text);
-//         }
-//       }, 30);
-//     }, 5000);
-    
-//     return () => clearInterval(glitchInterval);
-//   }, [text]);
-  
-//   return <span className={className}>{displayText}</span>;
-// };
-
-const Events: React.FC = () => {
-  const navigate = useNavigate();
-  // const [activeCard, setActiveCard] = useState<string | null>(null);
+  const eventsData: Event[] = [
+    {
+      id: 1,
+      title: 'Glitchcraft 2.0',
+      type: 'TECH FEST',
+      duration: '12 hours',
+      mode: 'INPERSON',
+      date: '5th & 6th March, 2026',
+      location: 'Dayananda Sagar College of Engineering, Bangalore',
+      eligibility: 'Students from all over the world',
+      thumbnail:
+        'https://res.cloudinary.com/dbe8rhiyq/image/upload/v1771049745/Gc26_vcl7db.jpg',
+      description: 'Glitchcraft — Decode the glitch. Defend the future.',
+      missionId: 'GLITCHCRAFT-002',
+      icon: Lock,
+      color: {
+        primary: 'text-purple-400',
+        secondary: 'text-purple-300',
+        gradient:
+          'bg-gradient-to-r from-purple-600/20 to-blue-600/20 hover:from-purple-600/30 hover:to-blue-600/30',
+        glow: 'shadow-purple-500/20',
+        border: 'border-purple-500/20',
+        bg: 'bg-slate-900/40'
+      },
+      metadata: {
+        focusAreas: ['Cryptography', 'Pattern Analysis', 'Logic Puzzles', 'Reverse Thinking']
+      }
+    },
+    {
+      id: 2,
+      title: 'SANDBOX V2.0',
+      type: 'CYBER SECURITY HACKATHON',
+      duration: '24 hours',
+      mode: 'INPERSON',
+      date: '7th & 8th March 2026',
+      location: 'Dayananda Sagar College of Engineering, Bangalore',
+      eligibility: 'Students from all over the world',
+      thumbnail:
+        'https://res.cloudinary.com/dbe8rhiyq/image/upload/v1771050995/Sandboxv2.0_f9wigw.jpg',
+      description:
+        'The ultimate 24-hour international hackathon returns! Join brilliant minds from around the globe to build innovative solutions, compete for amazing prizes, and push the boundaries of technology.',
+      missionId: 'RECURZIVE-V3',
+      showCTA: true,
+      ctaLink: 'https://aegis-sandbox-v.devfolio.co/overview',// added ctaLink for sandbox v2.0 
+      icon: Terminal,
+      color: {
+        primary: 'text-cyan-400',
+        secondary: 'text-cyan-300',
+        gradient:
+          'bg-gradient-to-r from-cyan-600/20 to-blue-600/20 hover:from-cyan-600/30 hover:to-blue-600/30',
+        glow: 'shadow-cyan-500/20',
+        border: 'border-cyan-500/20',
+        bg: 'bg-slate-900/40'
+      },
+      metadata: {
+        focusAreas: ['Web Security', 'Networking', 'System Hardening', 'Hackathon']
+      }
+    },
+    {
+      id: 3,
+      title: 'SANDBOX V1.0 ',
+      type: 'CYBER SECURITY HACKATHON',
+      duration: '24 hours',
+      mode: 'INPERSON',
+      date: '1st March 2025',
+      location: 'Dayananda Sagar College of Engineering, Bangalore',
+      eligibility: 'Students from all over the world',
+      thumbnail:
+        'https://res.cloudinary.com/dyiohvauq/image/upload/v1769298651/aegis/events/sandbox.jpg',
+      description:
+        'The ultimate 24-hour international hackathon returns! Join brilliant minds from around the globe to build innovative solutions, compete for amazing prizes, and push the boundaries of technology.',
+      missionId: 'RECURZIVE-V2',
+      showCTA: true,
+      ctaLink: '/sandbox',
+      icon: Terminal,
+      color: {
+        primary: 'text-cyan-400',
+        secondary: 'text-cyan-300',
+        gradient:
+          'bg-gradient-to-r from-cyan-600/20 to-blue-600/20 hover:from-cyan-600/30 hover:to-blue-600/30',
+        glow: 'shadow-cyan-500/20',
+        border: 'border-cyan-500/20',
+        bg: 'bg-slate-900/40'
+      },
+      metadata: {
+        focusAreas: ['Web Security', 'Networking', 'System Hardening', 'Hackathon']
+      }
+    },
+    {
+      id: 4,
+      title: 'Glitchcraft',
+      type: 'TECH FEST',
+      duration: '12 hours',
+      mode: 'INPERSON',
+      date: '27 February, 2025',
+      location: 'Dayananda Sagar College of Engineering, Bangalore',
+      eligibility: 'Students from all over the world',
+      thumbnail:
+        'https://res.cloudinary.com/dyiohvauq/image/upload/v1769299403/aegis/events/glitchcraft.jpg',
+      description: 'Glitchcraft — Decode the glitch. Defend the future.',
+      missionId: 'GLITCHCRAFT-001',
+      icon: Lock,
+      color: {
+        primary: 'text-purple-400',
+        secondary: 'text-purple-300',
+        gradient:
+          'bg-gradient-to-r from-purple-600/20 to-blue-600/20 hover:from-purple-600/30 hover:to-blue-600/30',
+        glow: 'shadow-purple-500/20',
+        border: 'border-purple-500/20',
+        bg: 'bg-slate-900/40'
+      },
+      metadata: {
+        focusAreas: ['Cryptography', 'Pattern Analysis', 'Logic Puzzles', 'Reverse Thinking']
+      }
+    },
+     {
+      id: 5,
+      title: 'AEGIS Internal CTF',
+      type: 'CAPTURE THE FLAG',
+      duration: '6 hours',
+      mode: 'INPERSON',
+      date: '18th September 2024',
+      showCTA: false,
+      location: 'Dayananda Sagar College of Engineering, Bangalore',
+      eligibility: '2nd and 3rd year engineering students',
+      thumbnail:
+        "https://res.cloudinary.com/dyiohvauq/image/upload/v1769350431/internal/part_1/7687d504-2a05-4545-ad4b-6445536680f7.webp",
+      description:
+        'An internal CTF competition challenging students to think critically and apply real-world cybersecurity skills. Participants tackled challenges in cryptography, web exploitation, forensics, and reverse engineering, fostering problem-solving, teamwork, and practical security awareness.',
+      missionId: 'AEGIS-CTF-2024',
+      icon: Shield,
+      color: {
+        primary: 'text-emerald-400',
+        secondary: 'text-emerald-300',
+        gradient:
+          'bg-gradient-to-r from-emerald-600/20 to-teal-600/20 hover:from-emerald-600/30 hover:to-teal-600/30',
+        glow: 'shadow-emerald-500/20',
+        border: 'border-emerald-500/20',
+        bg: 'bg-slate-900/40'
+      },
+      metadata: {
+        focusAreas: ['Cryptography', 'Web Exploitation', 'Forensics', 'Reverse Engineering']
+      }
+    },
+    {
+      id: 6,
+      title: 'Decipher',
+      type: 'CAPTURE THE FLAG',
+      duration: '8 hours',
+      mode: 'INPERSON',
+      date: '10th July 2024',
+      showCTA: false,
+      location: 'Dayananda sagar college of engineering, Bangalore',
+      eligibility: 'Open to all students',
+      // Using a placeholder thumbnail since one wasn't provided for this specific event card context
+      thumbnail: ' https://res.cloudinary.com/dyiohvauq/image/upload/v1769352096/aegis/events/decipher.jpg', 
+      description:
+        'Get ready for an electrifying hour of brain-teasing fun at Decipher! Hosted by the Department of CSE (Cyber Security), this Capture The Flag (CTF) event promises to challenge your wits and keep you on the edge of your seat. In the world of cyber, the Flag is the prize!',
+      missionId: 'DECIPHER-CTF-2024',
+      icon: Flag,
+      color: {
+        primary: 'text-indigo-400',
+        secondary: 'text-indigo-300',
+        gradient:
+          'bg-gradient-to-r from-indigo-600/20 to-violet-600/20 hover:from-indigo-600/30 hover:to-violet-600/30',
+        glow: 'shadow-indigo-500/20',
+        border: 'border-indigo-500/20',
+        bg: 'bg-slate-900/40'
+      },
+      metadata: {
+        focusAreas: ['CTF Challenges', 'Brain Teasers', 'Problem Solving', 'Cyber Security']
+      }
+    }
+  ];
 
   return (
-    <div className="min-h-screen bg-black text-white relative overflow-hidden pt-24">
-      
-      {/* Subtle grid background */}
-      <div className="fixed inset-0 bg-[linear-gradient(rgba(0,150,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(0,150,255,0.02)_1px,transparent_1px)] bg-[size:60px_60px]" />
+    <div className="min-h-screen bg-black text-white relative overflow-hidden">
+      {/* GRID BACKGROUND (BOTTOM LAYER) */}
+    <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff10_1px,transparent_1px),linear-gradient(to_bottom,#ffffff10_1px,transparent_1px)] bg-[size:28px_28px] pointer-events-none"></div>
 
-      <div className="relative z-10 max-w-6xl mx-auto px-4">
+      {/* GLOWING ORBS (MIDDLE LAYER) */}
+      <div className="fixed z-[1] top-20 left-10 w-96 h-96 bg-cyan-600/20 rounded-full blur-[128px] animate-pulse" />
+      <div className="fixed z-[1] bottom-20 right-10 w-96 h-96 bg-purple-600/20 rounded-full blur-[128px] animate-pulse" />
+      <div className="fixed z-[1] top-1/2 left-1/3 w-72 h-72 bg-blue-600/15 rounded-full blur-[100px] animate-pulse" />
 
+      {/* CONTENT (TOP LAYER) */}
+      <div className="relative z-10">
         {/* Header */}
-        <section className="text-center mb-16">
-          <h1 className="text-5xl md:text-6xl font-extrabold tracking-tight text-cyan-400">
-            EVENTS
-          </h1>
-          <p className="mt-4 text-sm md:text-base text-cyan-300/70 font-mono">
-            Offensive • Defensive • Cryptographic
+        <section className="min-h-[30vh] flex flex-col items-center justify-center px-4 pt-32 pb-8">
+          <div className="max-w-5xl mx-auto text-center">
+            <h1 className="text-6xl md:text-7xl font-bold tracking-tight">
+              EVENTS
+            </h1>
+          </div>
+        </section>
+
+        {/* Events Grid */}
+        <section className="px-4 pb-12 max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
+            {eventsData.map((event) => (
+              <EventCard
+                key={event.id}
+                event={event}
+                isActive={activeCard === event.title.toLowerCase()}
+                onHover={() => setActiveCard(event.title.toLowerCase())}
+                onLeave={() => setActiveCard(null)}
+              />
+            ))}
+          </div>
+        </section>
+
+        {/* Footer */}
+        <div className="pb-12 text-center">
+          <p className="text-slate-600 text-sm font-mono">
+            More missions coming soon...
           </p>
-        </section>
-
-        {/* Cards */}
-        <section className="grid grid-cols-1 md:grid-cols-2 gap-8">
-
-          {/* SANDBOX */}
-          <div
-            // onMouseEnter={() => setActiveCard('sandbox')}
-            // onMouseLeave={() => setActiveCard(null)}
-            className="relative border border-cyan-500/20 rounded-xl bg-black/70 backdrop-blur-sm
-                       transition-all duration-300 hover:border-cyan-400/50 hover:-translate-y-1"
-          >
-            <div className="p-6 flex flex-col h-full">
-
-              <div className="flex items-center gap-3 mb-3">
-                <Terminal className="w-6 h-6 text-cyan-400" />
-                <h2 className="text-2xl font-bold text-cyan-400">
-                  SANDBOX
-                </h2>
-              </div>
-
-              <p className="text-sm text-gray-400 mb-4 leading-relaxed">
-                24-hour national-level cybersecurity hackathon focused on real-world
-                attack and defense scenarios.
-              </p>
-
-              <div className="flex flex-wrap gap-2 mb-6">
-                {['Web', 'Networking', 'Hardening'].map(tag => (
-                  <span
-                    key={tag}
-                    className="px-2.5 py-1 text-xs font-mono
-                               border border-cyan-500/20 text-cyan-300 rounded"
-                  >
-                    {tag}
-                  </span>
-                ))}
-              </div>
-
-              <button
-                onClick={() => navigate('/events/sandbox')}
-                className="mt-auto w-full py-3 rounded-lg
-                           bg-cyan-600/90 hover:bg-cyan-500
-                           transition-colors font-semibold text-black"
-              >
-                ENTER SANDBOX
-              </button>
-            </div>
-          </div>
-
-          {/* GLITCHCRAFT */}
-          <div
-            // onMouseEnter={() => setActiveCard('glitchcraft')}
-            // onMouseLeave={() => setActiveCard(null)}
-            className="relative border border-purple-500/20 rounded-xl bg-black/70 backdrop-blur-sm
-                       transition-all duration-300 hover:border-purple-400/50 hover:-translate-y-1"
-          >
-            <div className="p-6 flex flex-col h-full">
-
-              <div className="flex items-center gap-3 mb-3">
-                <Lock className="w-6 h-6 text-purple-400" />
-                <h2 className="text-2xl font-bold text-purple-400">
-                  GLITCHCRAFT
-                </h2>
-              </div>
-
-              <p className="text-sm text-gray-400 mb-4 leading-relaxed">
-                Decode patterns, break ciphers, and solve logic-driven security challenges.
-              </p>
-
-              <div className="flex flex-wrap gap-2 mb-6">
-                {['Crypto', 'Logic', 'Reverse'].map(tag => (
-                  <span
-                    key={tag}
-                    className="px-2.5 py-1 text-xs font-mono
-                               border border-purple-500/20 text-purple-300 rounded"
-                  >
-                    {tag}
-                  </span>
-                ))}
-              </div>
-
-              <button
-                onClick={() => navigate('/events/glitchcraft')}
-                className="mt-auto w-full py-3 rounded-lg
-                           bg-purple-600/90 hover:bg-purple-500
-                           transition-colors font-semibold text-black"
-              >
-                BEGIN DECIPHER
-              </button>
-            </div>
-          </div>
-
-        </section>
-
-        <div className="h-24" />
+        </div>
       </div>
     </div>
   );
 };
-export default Events;
+
+export default EventsPage;

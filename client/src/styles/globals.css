@@ -5,80 +5,80 @@
 
 /* Proza Libre Font - Local Files */
 @font-face {
-  font-family: 'Proza Libre1';
-  src: url('../assets/Fonts/ProzaLibre/ProzaLibre-Regular.ttf') format('truetype');
+  font-family: "Proza Libre1";
+  src: url("../assets/Fonts/ProzaLibre/ProzaLibre-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Proza Libre2';
-  src: url('../assets/Fonts/ProzaLibre/ProzaLibre-Italic.ttf') format('truetype');
+  font-family: "Proza Libre2";
+  src: url("../assets/Fonts/ProzaLibre/ProzaLibre-Italic.ttf") format("truetype");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Proza Libre3';
-  src: url('../assets/Fonts/ProzaLibre/ProzaLibre-Medium.ttf') format('truetype');
+  font-family: "Proza Libre3";
+  src: url("../assets/Fonts/ProzaLibre/ProzaLibre-Medium.ttf") format("truetype");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Proza Libre4';
-  src: url('../assets/Fonts/ProzaLibre/ProzaLibre-MediumItalic.ttf') format('truetype');
+  font-family: "Proza Libre4";
+  src: url("../assets/Fonts/ProzaLibre/ProzaLibre-MediumItalic.ttf") format("truetype");
   font-weight: 500;
   font-style: italic;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Proza Libre5';
-  src: url('../assets/Fonts/ProzaLibre/ProzaLibre-SemiBold.ttf') format('truetype');
+  font-family: "Proza Libre5";
+  src: url("../assets/Fonts/ProzaLibre/ProzaLibre-SemiBold.ttf") format("truetype");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Proza Libre6';
-  src: url('../assets/Fonts/ProzaLibre/ProzaLibre-SemiBoldItalic.ttf') format('truetype');
+  font-family: "Proza Libre6";
+  src: url("../assets/Fonts/ProzaLibre/ProzaLibre-SemiBoldItalic.ttf") format("truetype");
   font-weight: 600;
   font-style: italic;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Proza Libre7';
-  src: url('../assets/Fonts/ProzaLibre/ProzaLibre-Bold.ttf') format('truetype');
+  font-family: "Proza Libre7";
+  src: url("../assets/Fonts/ProzaLibre/ProzaLibre-Bold.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Proza Libre8';
-  src: url('../assets/Fonts/ProzaLibre/ProzaLibre-BoldItalic.ttf') format('truetype');
+  font-family: "Proza Libre8";
+  src: url("../assets/Fonts/ProzaLibre/ProzaLibre-BoldItalic.ttf") format("truetype");
   font-weight: 700;
   font-style: italic;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Proza Libre9';
-  src: url('../assets/Fonts/ProzaLibre/ProzaLibre-ExtraBold.ttf') format('truetype');
+  font-family: "Proza Libre9";
+  src: url("../assets/Fonts/ProzaLibre/ProzaLibre-ExtraBold.ttf") format("truetype");
   font-weight: 800;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Proza Libre10';
-  src: url('../assets/Fonts/ProzaLibre/ProzaLibre-ExtraBoldItalic.ttf') format('truetype');
+  font-family: "Proza Libre10";
+  src: url("../assets/Fonts/ProzaLibre/ProzaLibre-ExtraBoldItalic.ttf") format("truetype");
   font-weight: 800;
   font-style: italic;
   font-display: swap;
@@ -86,8 +86,8 @@
 
 /* Qontra Font - Local File */
 @font-face {
-  font-family: 'Qontra1';
-  src: url('../assets/Fonts/Qontra/Qontra.otf') format('opentype');
+  font-family: "Qontra1";
+  src: url("../assets/Fonts/Qontra/Qontra.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -95,16 +95,16 @@
 
 /* Ikaros Font - Local Files */
 @font-face {
-  font-family: 'Ikaros1';
-  src: url('../assets/Fonts/Ikaros/Ikaros-Light.otf') format('opentype');
+  font-family: "Ikaros1";
+  src: url("../assets/Fonts/Ikaros/Ikaros-Light.otf") format("opentype");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Ikaros2';
-  src: url('../assets/Fonts/Ikaros/Ikaros-Regular.otf') format('opentype');
+  font-family: "Ikaros2";
+  src: url("../assets/Fonts/Ikaros/Ikaros-Regular.otf") format("opentype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -112,9 +112,18 @@
 
 /* Ailerons Font - Local File */
 @font-face {
-  font-family: 'Ailerons';
-  src: url('../assets/Fonts/Ailerons/Ailerons Regular.ttf') format('truetype');
+  font-family: "Ailerons";
+  src: url("../assets/Fonts/Ailerons/Ailerons Regular.ttf") format("truetype");
   font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Pacifico Font - used in 'meet' word of members page */
+@font-face {
+  font-family: "Pacifico";
+  src: url("../assets/Fonts/Pacifico-Regular/Pacifico-Regular.ttf") format("truetype");
+  font-weight: normal;
   font-style: normal;
   font-display: swap;
 }
@@ -134,7 +143,11 @@
 }
 
 :root {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
   line-height: 1.6;
   font-weight: 400;
 
@@ -199,16 +212,16 @@ body {
 }
 
 .glass-card {
-  background: rgba(24, 24, 27, 0.4);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  background: rgba(24, 24, 27, 0.9);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(25px);
   border: 1px solid rgba(255, 255, 255, 0.05);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .glass-card:hover {
-  background: rgba(24, 24, 27, 0.6);
-  border-color: rgba(59, 130, 246, 0.3);
+  background: rgba(24, 24, 27, 0.8);
+  border-color: rgba(59, 130, 246, 0.8);
   transform: translateY(-4px);
   box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
 }
@@ -250,7 +263,6 @@ body {
   }
 }
 
-
 .animate-scroll {
   animation: scroll var(--animation-duration) var(--animation-direction) linear infinite;
 }
@@ -267,7 +279,6 @@ body {
 .gallery-hover-fast:hover .animate-scroll {
   animation-play-state: paused;
 }
-
 
 /* Breathe animation for "Welcome to" text */
 @keyframes breathe {
@@ -329,7 +340,9 @@ body {
 }
 
 @keyframes neon-pulse {
-  0%, 100% {
+
+  0%,
+  100% {
     text-shadow:
       0 1px 2px rgba(0, 0, 0, 0.6),
       0 0 6px rgba(168, 85, 247, 0.45),
@@ -343,7 +356,6 @@ body {
       0 0 18px rgba(168, 85, 247, 0.35);
   }
 }
-
 
 @theme inline {
   --radius-sm: calc(var(--radius) - 4px);
@@ -429,6 +441,7 @@ body {
     @apply bg-background text-foreground;
   }
 }
+
 /* =========================================================
    ACHIEVEMENTS PAGE – CUSTOM ADDITIONS (SCOPED & MINIMAL)
    ========================================================= */
@@ -439,6 +452,7 @@ body {
     opacity: 0;
     transform: translateY(18px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -455,6 +469,7 @@ body {
     opacity: 0;
     transform: scale(0.85);
   }
+
   to {
     opacity: 1;
     transform: scale(1);
@@ -467,7 +482,7 @@ body {
 
 /* Agent name (clean, premium) */
 .agent-name {
-  font-family: 'Orbitron', sans-serif;
+  font-family: "Orbitron", sans-serif;
   letter-spacing: 0.25em;
   text-transform: uppercase;
   transition: color 0.3s ease;
@@ -487,12 +502,10 @@ body {
   content: "";
   position: absolute;
   inset: -35%;
-  background: linear-gradient(
-    120deg,
-    transparent 30%,
-    rgba(103, 232, 249, 0.18),
-    transparent 60%
-  );
+  background: linear-gradient(120deg,
+      transparent 30%,
+      rgba(103, 232, 249, 0.18),
+      transparent 60%);
   transform: translateX(-120%);
   transition: transform 0.7s ease;
   pointer-events: none;
@@ -504,9 +517,17 @@ body {
 
 /* Robot float (idle) */
 @keyframes robotFloat {
-  0% { transform: translateY(0); }
-  50% { transform: translateY(-6px); }
-  100% { transform: translateY(0); }
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
 }
 
 .animate-float {
@@ -515,9 +536,17 @@ body {
 
 /* Robot nod (on arrival) */
 @keyframes nod {
-  0% { transform: translateY(0); }
-  40% { transform: translateY(6px); }
-  100% { transform: translateY(0); }
+  0% {
+    transform: translateY(0);
+  }
+
+  40% {
+    transform: translateY(6px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
 }
 
 .animate-nod {
@@ -529,6 +558,7 @@ body {
     opacity: 0;
     transform: translateY(12px) scale(0.9);
   }
+
   to {
     opacity: 1;
     transform: translateY(0) scale(1);
@@ -540,10 +570,65 @@ body {
 }
 
 @keyframes bounceSoft {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-4px); }
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-4px);
+  }
 }
 
 .animate-bounce-soft {
   animation: bounceSoft 1.4s ease-in-out infinite;
+}
+
+.font-pacifico {
+  font-family: "Pacifico", cursive;
+  -webkit-text-stroke: 0.5px currentColor;
+  text-shadow:
+    0 0 1px currentColor,
+    0 0 1px currentColor,
+    0 0 1px currentColor;
+}
+
+/* =========================================================
+   REGISTRATION FORM STYLES
+   ========================================================= */
+
+/* Event card animations */
+.event-card {
+  animation: fadeInUp 0.5s ease-out both;
+}
+
+/* Form input and group styles */
+.form-group {
+  @apply relative;
+}
+
+.form-label {
+  @apply block text-sm font-medium text-zinc-300 mb-2 font-['Proza_Libre3'];
+}
+
+.form-input {
+  @apply w-full px-4 py-3 bg-zinc-900/50 border border-zinc-700 rounded-lg text-white placeholder-zinc-500 focus:outline-none focus:border-purple-500 focus:ring-2 focus:ring-purple-500/20 transition-all duration-300 font-['Proza_Libre1'];
+}
+
+.form-input:hover {
+  @apply border-zinc-600;
+}
+
+.form-input:focus {
+  @apply bg-zinc-900/70;
+}
+
+/* Form validation styles */
+.form-input:invalid:not(:placeholder-shown) {
+  @apply border-red-500;
+}
+
+.form-input:valid:not(:placeholder-shown) {
+  @apply border-green-500;
 }

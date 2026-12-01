@@ -9,7 +9,7 @@ import {
     useRef,
     useState,
 } from "react"
-import { motion, useInView, type MotionProps } from "motion/react"
+import { motion, useInView, type MotionProps } from "framer-motion"
 
 import { cn } from "@/lib/utils"
 
@@ -232,7 +232,7 @@ export const Terminal = ({
                 className
             )}
         >
-            <div className="flex flex-col gap-y-2 border-b border-purple-500/30 p-4">
+            <div className="flex flex-col gap-y-2 border-b border-zinc-800 p-4">
                 <div className="flex flex-row gap-x-2">
                     <div className="h-2 w-2 rounded-full bg-red-500"></div>
                     <div className="h-2 w-2 rounded-full bg-yellow-500"></div>
